@@ -15,7 +15,8 @@ This deep learning project implements a novel approach to speech emotion recogni
 ser-model-deep-learning/
 ├── notebooks/
 │   └── ser-model-deep-learning.ipynb    # Main implementation notebook
-├── requirements.txt    # Python dependencies
+├── Research-paper/
+│   └── electronics-13-01314-v3.pdf    # Research paper
 └── README.md          # This file
 ```
 
