@@ -41,7 +41,7 @@ ser-model-deep-learning/
 - **Analysis**: Confusion matrices for detailed performance insights
 - **Visualization**: Spectrogram plots for feature interpretation
 
-## 📊 Datasets
+## Datasets
 
 - **EmoDB**: Berlin Database of Emotional Speech - German emotional speech corpus
 - **RAVDESS**: Ryerson Audio-Visual Database of Emotional Speech and Song - English emotional speech/song corpus
@@ -60,11 +60,4 @@ The enhanced VAE + Diffusion approach should demonstrate:
 - Better generalization across different emotional categories
 - Enhanced performance on limited training data scenarios
 
-## Research Context
-
-This implementation is based on recent advances in generative modeling for speech emotion recognition, specifically drawing from Kim & Lee (2024) methodology that combines variational autoencoders with diffusion models for data enhancement.
-
-
-
-quests are welcome! Feel free to check the [issues page](../../issues) if you want to contribute.
 
